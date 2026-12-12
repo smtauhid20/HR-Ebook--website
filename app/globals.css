@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== THEME — HR-professional palette (change colours ONLY here) =====
+   navy  : trust, authority      brand : corporate blue
+   teal  : growth / people       cta   : action buttons (white text, AA contrast) */
+:root {
+  --c-navy: 23 43 77;      /* #172B4D */
+  --c-brand: 38 99 160;    /* #2663A0 */
+  --c-teal: 31 138 125;    /* #1F8A7D */
+  --c-cta: 20 118 107;     /* #14766B */
+  --c-soft: 242 246 250;   /* #F2F6FA */
+  --c-ink: 26 35 50;       /* #1A2332 */
+  --c-muted: 91 105 125;   /* #5B697D */
+  --c-line: 224 231 240;   /* #E0E7F0 */
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-soft font-sans text-ink antialiased; font-size: 17px; line-height: 1.8; }
+
+@layer components {
+  .wrap { @apply mx-auto max-w-6xl px-5; }
+  .section { @apply py-16 md:py-20; }
+  .eyebrow { @apply mb-2 inline-block text-sm font-semibold tracking-wide text-teal; }
+  .h2 { @apply mb-2 text-[1.7rem] font-bold leading-snug md:text-4xl; }
+  .lead { @apply max-w-2xl text-muted; }
+  .card { @apply rounded-2xl border border-line bg-white p-6 shadow-[0_4px_18px_rgba(23,43,77,.05)]; }
+  .btn { @apply inline-block cursor-pointer rounded-xl bg-cta px-7 py-3.5 text-lg font-bold text-white shadow-lg shadow-cta/25 transition hover:-translate-y-0.5 hover:bg-teal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand; }
+  .btn-ghost { @apply inline-block rounded-xl border border-white/50 px-7 py-3.5 text-lg font-semibold text-white transition hover:bg-white/10; }
+  .input { @apply w-full rounded-lg border-[1.5px] border-line bg-white px-3.5 py-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/20; }
+}

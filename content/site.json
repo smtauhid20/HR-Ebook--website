@@ -1,0 +1,34 @@
+{
+  "_help": "ওয়েবসাইট সেটিংস ও মূল্য। ধাপ ৩-এর পর মূল্য Database থেকে আসবে, ধাপ ৬-এ অ্যাডমিন প্যানেল থেকে বদলানো যাবে।",
+  "siteName": "HR Beginner Guide",
+  "siteUrl": "http://localhost:3000",
+  "description": "বাস্তব কর্মক্ষেত্রে HR শেখার সম্পূর্ণ প্র্যাক্টিক্যাল গাইড — Recruitment, Payroll, শ্রম আইন, PMS ও HR Toolkit। লেখক SM Tauhidul Haq।",
+  "contactEmail": "contact@example.com",
+  "whatsappNumber": "8801XXXXXXXXX",
+  "whatsappWelcome": "আসসালামু আলাইকুম, HR Beginner Guide ইবুক সম্পর্কে জানতে চাই।",
+  "product": {
+    "slug": "hr-beginner-guide",
+    "title": "HR Beginner Guide",
+    "subtitle": "শূন্য থেকে Human Resource Management",
+    "coverImage": "",
+    "regularPrice": 500,
+    "discountEnabled": true,
+    "discountPercent": 30,
+    "offerPrice": null,
+    "offerStart": null,
+    "offerEnd": "2026-12-31T23:59:59+06:00"
+  },
+  "manualPayment": {
+    "bkash": "01XXXXXXXXX",
+    "nagad": "01XXXXXXXXX",
+    "rocket": "01XXXXXXXXX"
+  },
+  "autoPaymentEnabled": false,
+  "logoUrl": "",
+  "faviconUrl": "",
+  "social": {
+    "facebook": "",
+    "youtube": "",
+    "linkedin": ""
+  }
+}
